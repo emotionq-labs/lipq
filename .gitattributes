@@ -1,0 +1,2 @@
+# Keep project documentation out of GitHub's auto-generated "Source code" archives and `git archive`.
+docs/ export-ignore
